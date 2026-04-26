@@ -1,0 +1,26 @@
+batch_size: 512
+blr: 0.0003
+data_path: ./data
+dataset: BIC
+encoder_dim:
+- - 2000
+  - 1024
+  - 1024
+  - 1024
+  - 128
+- - 2000
+  - 1024
+  - 1024
+  - 1024
+  - 128
+- - 885
+  - 1024
+  - 1024
+  - 1024
+  - 128
+momentum: 0.98
+n_classes: 4
+output_dir: models
+seed: 4
+temperature: 0.5
+weight_decay: 0
